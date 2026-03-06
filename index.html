@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <title>Sign-up Form</title>
+    <meta name="description" content="" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" type="text/css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="image-container">
+        <div class="odin">
+          <img src="assets/odin-lined.png" /><span>ODIN</span>
+        </div>
+        <p>
+          Photo by
+          <a
+            href="https://unsplash.com/@emilwidlund?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+            >Emil Widlund</a
+          >
+          on
+          <a
+            href="https://unsplash.com/photos/photo-of-brown-wooden-bookshelf-xrbbXIXAWY0?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+            >Unsplash</a
+          >
+        </p>
+      </div>
+      <div class="form-container">
+        <div class="form-description">
+          <p>Join the library nook.</p>
+          <p>Sign up <i>now</i>.</p>
+        </div>
+        <form method="post" id="form" action="/">
+          <h3>Ready?</h3>
+          <div class="form-row">
+            <div class="form-control">
+              <label for="firstname">FIRST NAME</label>
+              <input id="firstname" type="text" name="firstname" required />
+            </div>
+            <div class="form-control">
+              <label for="lastname">LAST NAME</label>
+              <input id="lastname" type="text" name="lastname" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-control">
+              <label for="email">EMAIL</label>
+              <input id="email" type="email" name="email" required />
+            </div>
+            <div class="form-control">
+              <label for="phonenumber">PHONE NUMBER</label>
+              <input id="phonenumber" type="tel" name="phonenumber" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-control">
+              <label for="password">PASSWORD</label>
+              <input id="password" type="password" name="password" required />
+            </div>
+            <div class="form-control">
+              <label for="confirm">CONFIRM PASSWORD</label>
+              <input id="confirm" type="password" name="confirm" required />
+            </div>
+          </div>
+        </form>
+        <button id="submit-button" type="submit" form="form">
+          Create Account
+        </button>
+        <p class="already">
+          Alredy have an account?
+          <a href="">Log in</a>
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

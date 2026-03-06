@@ -1,0 +1,145 @@
+@font-face {
+  font-family: "Norse";
+  src:
+    url("./fonts/Norse-Bold.woff2") format("woff2"),
+    url("./fonts/Norse-Bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+}
+
+.image-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+  height: 100vh;
+  background-image: url("./assets/library.jpg");
+  background-repeat: no-repeat;
+  background-position-x: 75%;
+  background-size: cover;
+}
+
+.odin {
+  margin-top: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.odin > span {
+  font-family: "Norse";
+  font-weight: bold;
+  font-style: normal;
+  font-size: 4rem;
+  color: white;
+}
+
+.odin > img {
+  align-self: center;
+  width: 15%;
+  height: auto;
+  opacity: 1;
+}
+
+.image-container > p {
+  align-self: center;
+  font-size: 0.75rem;
+  color: white;
+
+  a {
+    color: inherit !important;
+    text-decoration: underline;
+  }
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  flex: 2;
+  background-color: #f4f4f4;
+}
+
+.form-description {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-left: 2rem;
+  margin-top: 15%;
+  margin-bottom: 2.5rem;
+}
+
+#form {
+  background-color: white;
+  box-shadow: 0 5px 2px -2px #eaeaea;
+  padding-bottom: 1.5rem;
+
+  h3 {
+    margin-left: 2rem;
+  }
+}
+
+.form-row {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  margin: 1rem 2rem 1rem 2rem;
+}
+
+.form-control {
+  display: flex;
+  flex-direction: column;
+  width: 30%;
+
+  label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #595959;
+    width: 80%;
+  }
+
+  input {
+    border-radius: 5px;
+    border: 1px solid #d4d4d4;
+    font-size: 0.9rem;
+    width: 80%;
+    height: 1.75rem;
+  }
+}
+
+#submit-button {
+  background-color: #ff9a3c;
+  color: white;
+  font-weight: 1000;
+  border-radius: 5px;
+  border: none;
+  width: fit-content;
+  font-size: 1rem;
+  padding: 0.5rem 2rem 0.5rem 2rem;
+  margin-left: 2rem;
+  margin-top: 1.5rem;
+}
+
+.already {
+  margin-left: 2rem;
+  font-size: 0.9rem;
+
+  a {
+    text-decoration: none;
+    color: #ff9a3c;
+  }
+}
+
+input[type="password"]:invalid {
+  border-color: red;
+}
